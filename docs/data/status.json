@@ -1,13 +1,13 @@
 {
-  "fingerprint": "46b82ee4d3e3c1accf7dcd83ab979d7aff7fc8e088580cc16b92887eb200f7d0",
-  "ics_stamp": "20261219T010216Z",
-  "sequence": 20,
-  "changed_at": "2026-12-19T01:02:16+00:00",
-  "checked_at": "2026-12-20T10:28:41+00:00",
+  "fingerprint": "c457af1db5d946ec4365145ec2309a4b5db244038d808d9969320a0301a19574",
+  "ics_stamp": "20261221T005638Z",
+  "sequence": 21,
+  "changed_at": "2026-12-21T00:56:38+00:00",
+  "checked_at": "2026-12-21T00:56:38+00:00",
   "class": "1.A",
   "term_start": "2026-09-07",
   "term_end": "2026-12-23",
-  "lesson_events": 84,
+  "lesson_events": 81,
   "holiday_events": 4,
   "school_days": 13,
   "no_school_days": {
@@ -25,8 +25,15 @@
       "tt_num": "30",
       "label": "26-27 - T15 (14. 12. - 18. 12. 2026)",
       "valid_from": "2026-12-14",
-      "valid_to": "2026-12-23",
+      "valid_to": "2026-12-20",
       "weekly_blocks": 32
+    },
+    {
+      "tt_num": "31",
+      "label": "26-27 - T16 (21. 12. - 23. 12. 2026)",
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-23",
+      "weekly_blocks": 29
     }
   ]
 }
