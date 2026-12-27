@@ -1,26 +1,19 @@
 {
-  "fingerprint": "c457af1db5d946ec4365145ec2309a4b5db244038d808d9969320a0301a19574",
-  "ics_stamp": "20261221T005638Z",
-  "sequence": 21,
-  "changed_at": "2026-12-21T00:56:38+00:00",
-  "checked_at": "2026-12-27T01:13:35+00:00",
+  "fingerprint": "56663d0aca083447ed99e10fbc101f4a3b8197cae78735db9db1906279197985",
+  "ics_stamp": "20261227T112851Z",
+  "sequence": 22,
+  "changed_at": "2026-12-27T11:28:51+00:00",
+  "checked_at": "2026-12-27T11:28:51+00:00",
   "class": "1.A",
   "term_start": "2026-09-07",
   "term_end": "2026-12-23",
-  "lesson_events": 81,
+  "lesson_events": 50,
   "holiday_events": 4,
-  "school_days": 13,
+  "school_days": 8,
   "no_school_days": {
     "2026-11-18": "Dan sjećanja na žrtve Domovinskog rata"
   },
   "timetables": [
-    {
-      "tt_num": "29",
-      "label": "26-27 - T14 (07. 12. - 11. 12. 2026)",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-13",
-      "weekly_blocks": 31
-    },
     {
       "tt_num": "30",
       "label": "26-27 - T15 (14. 12. - 18. 12. 2026)",
